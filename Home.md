@@ -1,12 +1,12 @@
 # Welcome to the fastapi-ml-wrapper kit
 
 ## Before you start.
-This project is a FastAPI web wrapper designed to create a generic web service API for machine learning models.
+This project is a [FastAPI](https://fastapi.tiangolo.com/) web wrapper designed to create a generic web service API for machine learning models.
 
 You should have a basic understanding of the following:
-**How to program in Python**. The repo makes heavy use of classes, types, common machine learning libraries, FastAPI & Pydantic.
-**How to use GIT**. Clone, branch, commit and PR workflows.
-**Docker**. If you want to run the app in a container locally or deploy to a container host.
+**How to program in Python**. The repo makes heavy use of classes, types, common machine learning libraries, FastAPI & [Pydantic](https://docs.pydantic.dev/).  
+**How to use GIT**. Clone, branch, commit and PR workflows.  
+**Docker**. If you want to run the app in a container locally or deploy to a container host.  
 
 ## This documentation is split into four main parts:
 1. [Tutorial](https://github.com/similie/fastapi-ml-wrapper/wiki/1.-Tutorial). Quick start to get this repo producing predictions in your dev environment 
@@ -20,3 +20,5 @@ All contributions are welcome, please start by reading the [contributing guideli
 The project can only get better when more experience is added.
   
 
+## Prior work
+The rainfall prediction models added as example ML/AI models are an evolution of the work in our open source repo [Tabula Rasa](https://github.com/similie/Tabula-Rasa) which is now deprecated in favour of this version. 
