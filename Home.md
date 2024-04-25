@@ -9,10 +9,10 @@ You should have a basic understanding of the following:
 **Docker**. If you want to run the app in a container locally or deploy to a container host.
 
 ## This documentation is split into four main parts:
-1. Tutorial. Quick start to get this repo producing predictions in your dev environment 
-2. FYI. A quick explanation of the moving parts of the project.
-3. DIY. How to add your own machine learning (ML) model 
-4. API. Reference for the FastAPI (Starlette) backend
+1. [Tutorial](https://github.com/similie/fastapi-ml-wrapper/wiki/1.-Tutorial). Quick start to get this repo producing predictions in your dev environment 
+2. [FYI](https://github.com/similie/fastapi-ml-wrapper/wiki/2.-FYI.-How-the-project-is-put-together). A quick explanation of the moving parts of the project.
+3. [DIY](https://github.com/similie/fastapi-ml-wrapper/wiki/3.-DIY.-How-to-add-your-own-code). How to add your own machine learning (ML) model 
+4. [API](https://github.com/similie/fastapi-ml-wrapper/wiki/4.-API.-Reference-for-the-FastAPI-(Starlette)-backend). Reference for the FastAPI (Starlette) backend
 
 ## Contributing to the core project
 
