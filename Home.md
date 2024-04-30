@@ -1,12 +1,20 @@
 # Welcome to the fastapi-ml-wrapper kit
 
 ## Before you start.
-This project is a [FastAPI](https://fastapi.tiangolo.com/) web wrapper designed to create a generic web service API for machine learning models.
+This project is a [FastAPI](https://fastapi.tiangolo.com/) web wrapper designed to create a generic web service API for machine learning models.  
 
-You should have a basic understanding of the following:
-**How to program in Python**. The repo makes heavy use of classes, types, common machine learning libraries, FastAPI & [Pydantic](https://docs.pydantic.dev/).  
+You should have a basic understanding of the following:  
+**How to program in Python**. The repo makes heavy use of:  
+- classes,
+- types,
+- common machine learning libraries
+- [FastAPI](https://fastapi.tiangolo.com/)
+- [Pydantic](https://docs.pydantic.dev/).  
 **How to use GIT**. Clone, branch, commit and PR workflows.  
 **Docker**. If you want to run the app in a container locally or deploy to a container host.  
+  
+The repo also contains classes and query builders for interfacing with the awesome [Cube](https://cube.dev 
+) open source aggregation server. Full details are available on their site and they have a Docker image which will get you up and running quickly if you want to make use of this interface.  
 
 ## This documentation is split into four main parts:
 1. [Tutorial](https://github.com/similie/fastapi-ml-wrapper/wiki/1.-Tutorial). Quick start to get this repo producing predictions in your dev environment 
