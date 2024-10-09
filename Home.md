@@ -20,7 +20,7 @@ The repo also contains classes and query builders for interfacing with the aweso
 1. [Tutorial](https://github.com/similie/fastapi-ml-wrapper/wiki/1.-Tutorial). Quick start to get this repo producing predictions in your dev environment 
 2. [FYI](https://github.com/similie/fastapi-ml-wrapper/wiki/2.-FYI.-How-the-project-is-put-together). A quick explanation of the moving parts of the project.
 3. [DIY](https://github.com/similie/fastapi-ml-wrapper/wiki/3.-DIY.-How-to-add-your-own-code). How to add your own machine learning (ML) model 
-4. [API](http://127.0.0.1:5002/docs) - Interactive API documentation is published in a running developer environment. 
+4. API - Interactive API documentation is published in a running developer environment, normally [http://127.0.0.1:5002/docs](http://127.0.0.1:5002/docs). See the quick start guide.  
 
 ## Contributing to the core project
 
